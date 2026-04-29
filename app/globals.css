@@ -1,26 +1,38 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-background: #F7F6F3;
+  --color-foreground: #1A1A1A;
+  --color-mit-red: #A31F34;
+  --color-mit-red-dark: #7a1626;
+  --color-card: #FFFFFF;
+  --color-border: #E5E3DC;
+  --color-muted: #6B6960;
+  --color-muted-bg: #EEECEA;
+  --color-accent-teal: #2C7873;
+
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #A31F34;
+  color: white;
+}
+
+/* Snap scrolling for major sections */
+.snap-section {
+  scroll-snap-align: start;
 }

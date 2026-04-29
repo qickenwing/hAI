@@ -1,0 +1,97 @@
+{
+  "patterns": {
+    "scaffold_danger": {
+      "id": "scaffold_danger",
+      "verdict": "Attempt first — AI would short-circuit the learning here",
+      "why": "This task sits in the zone where struggle is the point. Cognitive load theory distinguishes between germane load (productive challenge that builds schemas) and extraneous load (confusion that doesn't). When you're starting something you'll need to recall later, the friction of not-yet-knowing-how is germane — it forces your brain to construct the solution path, not just follow one. Using AI to generate that path denies you the construction work, which is where durable memory forms. This is the generation effect: knowledge you produced yourself sticks; knowledge you passively received doesn't.",
+      "workflow": [
+        "Read the full problem and write down what you know and what you don't",
+        "Work through it until you hit a genuine wall — not just discomfort, a real block (aim for 20+ minutes of real effort)",
+        "If truly stuck, consult course materials first: notes, textbook, office hours, a peer",
+        "If still blocked, ask AI a targeted question about the concept blocking you — not 'solve this for me'",
+        "Once done, use AI to verify your approach and surface gaps you missed"
+      ]
+    },
+    "verifier": {
+      "id": "verifier",
+      "verdict": "Use AI as a verifier, not a scaffold",
+      "why": "You've already done the cognitive work — you have a solution and a model of why it works (or doesn't). At this stage, AI is genuinely useful: it can spot errors you've anchored to, suggest alternative approaches, and help you understand where your reasoning broke down. The generation effect is already in play; you're not bypassing anything. The only trap here is accepting AI feedback uncritically — it's wrong more often than it sounds.",
+      "workflow": [
+        "Present your complete solution to AI — not just the problem",
+        "Ask: 'What's wrong with this approach? What would you have done differently?'",
+        "For each piece of feedback, independently verify whether it's actually correct before accepting it",
+        "Summarize what you learned from the review in a sentence or two — the synthesis cements it"
+      ]
+    },
+    "stuck_helper": {
+      "id": "stuck_helper",
+      "verdict": "Get unstuck with AI — then close the tab",
+      "why": "You've engaged with the material enough to hit a real obstacle, which means partial schema construction is already in progress. Research on impasse-driven learning suggests that students who work through sticking points — rather than around them — show deeper retention than those who never got stuck at all. The goal now is to unblock, not to hand off. Let AI help you see past the immediate block, then do the work from there yourself. If you find yourself going back to AI every few minutes, that's a signal you're outsourcing the process rather than using it as a tool.",
+      "workflow": [
+        "Describe to AI what you've tried and exactly where you're stuck — specificity matters",
+        "Ask for a hint or the next conceptual step, not the full solution",
+        "Once you have the pointer, close the AI tab and continue independently",
+        "After finishing, come back and ask AI to review your complete work"
+      ]
+    },
+    "low_stakes": {
+      "id": "low_stakes",
+      "verdict": "This is what AI is for — use it freely",
+      "why": "If there's no future recall requirement and no cognitive skill being built, AI is a pure force multiplier. Formatting, scheduling, finding information, drafting logistical emails — these are tasks where offloading to AI has essentially zero learning cost and real time savings. The cognitive science here is simple: you can't lose knowledge you were never trying to build. Use it, review the output critically, and move on.",
+      "workflow": [
+        "Give AI full context on what you need — the more specific, the better the output",
+        "Review the output before using it; AI makes confident mistakes on specifics",
+        "Iterate once if needed",
+        "Move on — don't optimize forever"
+      ]
+    },
+    "study_guide": {
+      "id": "study_guide",
+      "verdict": "Use AI as a Socratic partner, not an answer machine",
+      "why": "Studying is retrieval practice — the learning happens when you force yourself to produce information without being shown it first. Using AI to explain things to you is largely passive re-reading with extra steps. The generation effect is blunt here: you need to be the one generating. Research on the testing effect consistently shows that being quizzed beats re-reading by a wide margin, even when you fail the quiz. Use AI to create that testing pressure, not to reduce it.",
+      "workflow": [
+        "Tell AI you want it to quiz you — give it the topic, the exam format, and the difficulty level",
+        "Answer each question before asking AI to evaluate your answer",
+        "For anything you got wrong or partially right, explain your understanding back to AI in your own words",
+        "Have AI identify what's incomplete in your explanation — not just give the right answer",
+        "Build a 'shakiest concepts' list and run a second round focused on those"
+      ]
+    },
+    "brainstorm": {
+      "id": "brainstorm",
+      "verdict": "This is AI's sweet spot — dive in",
+      "why": "Brainstorming is a divergent-thinking task where AI augments rather than replaces your cognition. You're not building recall-heavy procedural knowledge; you're generating possibility space. The risk isn't that AI does the thinking for you — it's that you accept its first output as the answer. AI is a confident generator of mediocre-to-decent ideas. Your job is to recognize which ones are actually interesting and push further. Treat it as an unusually well-read collaborator who doesn't know your actual constraints.",
+      "workflow": [
+        "Give AI a clear brief: the problem, constraints, and what 'good' looks like",
+        "Ask for 10 directions, not one solution — quantity first, quality later",
+        "Pick 2–3 that resonate and ask AI to pressure-test each one",
+        "Use AI to surface weak spots, precedents, and edge cases",
+        "Own the final call — AI doesn't know your context, your audience, or what you actually care about"
+      ]
+    },
+    "writing_scaffold": {
+      "id": "writing_scaffold",
+      "verdict": "Outline with AI — write every sentence yourself",
+      "why": "Writing well is a skill that requires practice generating language under the constraints of your own thinking. The cognitive science is clear: writing-to-learn works because the act of encoding your ideas into sentences forces you to clarify what you actually think. If AI writes the sentences, that clarification never happens. But AI can legitimately help you plan the architecture of an argument, identify logical gaps in an outline, and give structural feedback on a draft you've already written. The key distinction: use AI on the structure, not the prose.",
+      "workflow": [
+        "Freewrite your thesis and main points without AI — rough notes count, bullet points count",
+        "Ask AI to review your outline for logical gaps and argument structure",
+        "Write the draft yourself — every sentence, no exceptions",
+        "After finishing a complete draft, ask AI: 'What's the weakest part of this argument?'",
+        "Revise based on feedback, still in your own words"
+      ]
+    },
+    "reading_assist": {
+      "id": "reading_assist",
+      "verdict": "Use AI to map the territory — then read the terrain yourself",
+      "why": "Dense academic papers are hard because they assume background knowledge you may not have yet. AI is genuinely useful for building that scaffold: explaining terminology, previewing the argument, and helping you understand why a methodology was chosen. But if AI summarizes the paper for you, you get the map without the terrain — you'll know what the paper claims without engaging with the evidence and reasoning that make it convincing (or not). That distinction matters the moment you try to use the paper in your own work.",
+      "workflow": [
+        "Ask AI for a 3-sentence preview of the paper's main argument and methodology",
+        "Read the paper yourself, pausing on sections you don't follow",
+        "Use AI to explain specific confusing passages — not to summarize entire sections",
+        "After reading, explain the paper's contribution to AI in your own words",
+        "Ask AI what you missed or got wrong in your explanation"
+      ]
+    }
+  }
+}

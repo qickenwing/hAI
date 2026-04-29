@@ -1,0 +1,320 @@
+[
+  {
+    "id": "gir_pset",
+    "title": "GIR Problem Sets",
+    "subtitle": "Math, physics, chemistry — the foundational requirements",
+    "testing": "Your ability to construct solution paths from scratch. Not your ability to recognize a correct answer.",
+    "helps": [
+      {
+        "use": "Concept clarification when genuinely lost",
+        "prompt": "\"Explain the physical intuition behind why moment of inertia depends on the distribution of mass, not just the total mass. Don't give me a derivation — I want to understand what it means.\""
+      },
+      {
+        "use": "Verifying a completed solution",
+        "prompt": "\"Here's my full solution to this torque problem. What did I get wrong? What would a cleaner approach look like?\""
+      },
+      {
+        "use": "Understanding why you got something wrong",
+        "prompt": "\"My answer was X, the correct answer is Y. Walk me through the conceptual error, not just the algebra.\""
+      }
+    ],
+    "hurts": [
+      {
+        "trap": "Asking AI to start a problem for you",
+        "mechanism": "The generation effect: durable learning happens when you produce the solution path, not when you follow one. If AI sketches the setup, you never build the schema for how to approach this class of problem."
+      },
+      {
+        "trap": "Checking after every step",
+        "mechanism": "Interrupting your own working memory constantly prevents the integration of sub-steps into a coherent solution process. You end up dependent on external validation instead of developing an internal sense of whether something is right."
+      },
+      {
+        "trap": "Using AI explanations as a substitute for office hours",
+        "mechanism": "AI explains the standard textbook approach confidently, including when that's not what your professor taught. You can end up fluent in a slightly wrong version of the material."
+      }
+    ],
+    "workflow": [
+      "Read the full problem set before starting anything — understand what's being asked",
+      "Work each problem until you hit a genuine wall (20+ minutes of real effort, not just discomfort)",
+      "Stuck? Go to course notes, then textbook, then a study partner",
+      "Still stuck? Ask AI a targeted question about the blocking concept — not the problem itself",
+      "Complete your solution, then ask AI to review it and find gaps",
+      "Before the exam, use AI to quiz you on problem types — it generates question, you solve it, then compare"
+    ]
+  },
+  {
+    "id": "hass_essay",
+    "title": "HASS Essays",
+    "subtitle": "Humanities, Arts, and Social Sciences writing assignments",
+    "testing": "Your ability to construct and sustain a coherent argument. Your voice as a thinker.",
+    "helps": [
+      {
+        "use": "Structural feedback on an outline you've already written",
+        "prompt": "\"Here's my argument structure for this essay. What's the weakest logical link? Where does the argument need more support?\""
+      },
+      {
+        "use": "Finding gaps in your argument after drafting",
+        "prompt": "\"I've written a draft arguing X. What's the strongest counterargument I haven't addressed? What evidence would weaken my thesis?\""
+      },
+      {
+        "use": "Citation formatting and bibliography cleanup",
+        "prompt": "\"Format these sources in Chicago author-date style.\""
+      }
+    ],
+    "hurts": [
+      {
+        "trap": "Using AI to generate your thesis",
+        "mechanism": "The thesis is the intellectual core of the essay. If AI generates it, you spend the rest of the assignment defending someone else's position — which produces hollow writing and means you never had to think through the actual question."
+      },
+      {
+        "trap": "Asking AI to 'improve' your sentences",
+        "mechanism": "AI will make your writing sound more confident and less like you. Humanities graders are good at detecting this. More importantly, the act of searching for the right word is part of how you clarify what you mean."
+      },
+      {
+        "trap": "Using AI summary instead of reading the primary source",
+        "mechanism": "AI summaries of literary or philosophical texts are accurate in aggregate and wrong in the specifics that matter for close reading. You can end up citing things the author didn't quite say."
+      }
+    ],
+    "workflow": [
+      "Read the primary sources and take notes in your own words before involving AI",
+      "Freewrite your argument — even a messy paragraph is fine — before asking for any help",
+      "Use AI to stress-test your outline: ask for the strongest objection to each main point",
+      "Write the full draft yourself",
+      "After drafting, ask AI: 'What's the weakest paragraph? What's missing from my conclusion?'",
+      "Revise in your own words"
+    ]
+  },
+  {
+    "id": "major_pset",
+    "title": "Major-Specific Problem Sets",
+    "subtitle": "Course 6 (EECS), Course 18 (Math), Course 7 (Biology), etc.",
+    "testing": "Domain-specific reasoning and your ability to apply theoretical frameworks to novel problems.",
+    "helps": [
+      {
+        "use": "Debugging your reasoning after a complete attempt",
+        "prompt": "\"Here's my approach to this algorithms problem. I'm getting O(n²) when the answer should be O(n log n). What am I missing?\""
+      },
+      {
+        "use": "Understanding a theorem's intuition (not proof)",
+        "prompt": "\"What's the intuition behind the master theorem? I can memorize the formula but I don't know when to reach for it.\""
+      },
+      {
+        "use": "Generating similar practice problems",
+        "prompt": "\"Give me three more problems at this difficulty level that test the same concept.\""
+      }
+    ],
+    "hurts": [
+      {
+        "trap": "Using AI to set up the problem structure",
+        "mechanism": "In advanced courses, recognizing the problem type and choosing the right framework is often harder than executing the solution. If AI does that step, you never practice the diagnostic skill."
+      },
+      {
+        "trap": "Trusting AI on cutting-edge or specialized topics",
+        "mechanism": "AI is less reliable on advanced course material, especially anything that postdates its training or that involves subtle nuance your professor has emphasized. Wrong-but-confident AI answers have cost students points on exams."
+      },
+      {
+        "trap": "Using AI as a substitute for understanding a lecture you missed",
+        "mechanism": "Your professor's framing and emphasis on specific topics is often what's actually being tested. AI gives you the canonical explanation, not your professor's particular angle."
+      }
+    ],
+    "workflow": [
+      "Attempt the problem fully before consulting anything",
+      "If stuck on the approach, review lecture notes and section materials first",
+      "Use AI only for concept clarification — keep the problem itself away from it until you're done",
+      "After completing, have AI review your solution methodology",
+      "For exam prep, use AI as a quiz generator on the specific topics from problem sets"
+    ]
+  },
+  {
+    "id": "closed_book_exam",
+    "title": "Studying for a Closed-Book Exam",
+    "subtitle": "Finals, quizzes, anything where you're on your own",
+    "testing": "Retrieval from memory under pressure. Not comprehension with aids.",
+    "helps": [
+      {
+        "use": "AI as a quiz generator",
+        "prompt": "\"Quiz me on [topic]. Ask one question at a time. Don't tell me if I'm right until I've fully answered. Match the difficulty of an MIT final.\""
+      },
+      {
+        "use": "Identifying weak spots",
+        "prompt": "\"I explained [concept] as: [your explanation]. What's incomplete or wrong in my understanding?\""
+      },
+      {
+        "use": "Generating practice problems you haven't seen",
+        "prompt": "\"Give me a novel problem testing [concept] that isn't from the problem sets I've done.\""
+      }
+    ],
+    "hurts": [
+      {
+        "trap": "Reading AI explanations as your primary study method",
+        "mechanism": "Reading (even great explanations) is passive. Retrieval is active. The testing effect shows that attempting to recall something — even unsuccessfully — produces more durable learning than re-reading. Every minute of reading is a minute not spent practicing retrieval."
+      },
+      {
+        "trap": "Using AI to check answers before writing them out",
+        "mechanism": "If you know AI is there, you'll check too early. You need to fully commit to an answer (even a wrong one) before seeing the correct one — that's what creates the corrective encoding."
+      },
+      {
+        "trap": "Asking AI to explain the exam material in a new way when you're confused",
+        "mechanism": "Confusion is not always a signal that you need a better explanation — sometimes it's a signal that you need more retrieval practice. Reaching for AI when confused can prevent you from discovering that the confusion resolves with practice."
+      }
+    ],
+    "workflow": [
+      "Build a study guide by writing from memory (close all notes) — whatever gaps appear are your actual weak spots",
+      "Use AI to generate a timed quiz on each major topic",
+      "Answer every question before reading AI feedback — no peeking",
+      "For anything wrong, explain your understanding back to AI and ask it to find the flaw",
+      "Repeat the quiz on weak areas the next day (spaced repetition)"
+    ]
+  },
+  {
+    "id": "academic_papers",
+    "title": "Reading Academic Papers",
+    "subtitle": "Research literature, technical reports, primary sources",
+    "testing": "Critical engagement with evidence and methodology. The ability to assess a claim, not just understand it.",
+    "helps": [
+      {
+        "use": "Background scaffolding before reading",
+        "prompt": "\"In 3 sentences, what is [paper title] about and why does it matter? What should I understand before reading it?\""
+      },
+      {
+        "use": "Clarifying specific confusing passages",
+        "prompt": "\"This paragraph from the paper says: [paste]. I'm not following the methodology here — what is the authors' reasoning?\""
+      },
+      {
+        "use": "Checking your comprehension after reading",
+        "prompt": "\"I read this paper and my takeaway was [summary]. What did I miss or get wrong?\""
+      }
+    ],
+    "hurts": [
+      {
+        "trap": "Using AI summaries instead of reading the paper",
+        "mechanism": "AI summaries are accurate in aggregate and wrong in specifics. The methodological nuances, the caveats, the limitations — that's what separates a paper you've read from a paper you know about. In research settings, this distinction is visible immediately."
+      },
+      {
+        "trap": "Using AI to evaluate whether a paper is good",
+        "mechanism": "AI will give you a balanced take on any paper. Forming your own critical judgment about methodology and contribution is the actual skill being developed by reading papers."
+      }
+    ],
+    "workflow": [
+      "Ask AI for a 3-sentence preview and the key background concepts",
+      "Read abstract, introduction, and conclusion first to orient yourself",
+      "Read the full paper, using AI only for specific passage clarification",
+      "Write a 5-sentence summary from memory before looking at any notes",
+      "Ask AI what you missed or mischaracterized"
+    ]
+  },
+  {
+    "id": "coding_projects",
+    "title": "Coding Projects",
+    "subtitle": "UROPs, class projects, course-specific programming assignments",
+    "testing": "Depends on the project. Sometimes the architecture; sometimes the debugging; sometimes just whether it works.",
+    "helps": [
+      {
+        "use": "Boilerplate and scaffolding",
+        "prompt": "\"Generate a FastAPI project structure for a REST API with these endpoints: [list]. I'll fill in the logic.\""
+      },
+      {
+        "use": "Debugging with context",
+        "prompt": "\"Here's my function and the error I'm getting: [code + error]. What's wrong and why?\""
+      },
+      {
+        "use": "Understanding unfamiliar libraries",
+        "prompt": "\"I need to use [library] for [task]. Give me a minimal working example and explain the key concepts I need.\""
+      }
+    ],
+    "hurts": [
+      {
+        "trap": "Using AI to design the architecture before you've thought through it",
+        "mechanism": "Architectural decisions encode your understanding of the problem. If AI makes them, you'll struggle to debug, extend, or explain your own codebase — which matters enormously on UROPs and technical interviews."
+      },
+      {
+        "trap": "Accepting AI-generated code without reading it",
+        "mechanism": "AI generates plausible-looking code with subtle bugs. If you can't read and reason about the code you submit, you're setting up a painful debugging session later and a worse interview performance."
+      },
+      {
+        "trap": "Using AI to pass programming assignments without understanding the core concept",
+        "mechanism": "If the assignment is testing a specific algorithm or data structure and AI implements it for you, you'll fail to recognize when to apply it in novel contexts — exactly the thing technical interviews test."
+      }
+    ],
+    "workflow": [
+      "Sketch the architecture on paper or in comments before writing code",
+      "Write the core logic yourself — especially any algorithm the assignment is explicitly testing",
+      "Use AI freely for boilerplate, library syntax, and debugging",
+      "Read every line of AI-generated code before including it — if you can't explain it, rewrite it",
+      "After finishing, ask AI to code-review your work for clarity and edge cases"
+    ]
+  },
+  {
+    "id": "recruiting",
+    "title": "Recruiting Prep",
+    "subtitle": "Cover letters, behavioral interviews, technical screens",
+    "testing": "In behavioral interviews: self-awareness and communication. In technicals: reasoning under pressure.",
+    "helps": [
+      {
+        "use": "Cover letter editing (not drafting)",
+        "prompt": "\"Here's my cover letter draft. What's the weakest sentence? Where does it sound generic?\""
+      },
+      {
+        "use": "Mock behavioral interview practice",
+        "prompt": "\"Ask me behavioral interview questions for a software engineering role at [company]. One at a time. Give me feedback after each answer.\""
+      },
+      {
+        "use": "Technical concept review",
+        "prompt": "\"Quiz me on system design fundamentals. Ask about trade-offs, not just definitions.\""
+      }
+    ],
+    "hurts": [
+      {
+        "trap": "Using AI to write your cover letter",
+        "mechanism": "Recruiters read hundreds of these. AI prose has a recognizable register. More importantly, the cover letter is a forcing function for articulating why you actually want this — which you'll need to do in the interview."
+      },
+      {
+        "trap": "Memorizing AI-generated answers to behavioral questions",
+        "mechanism": "You'll answer smoothly until the interviewer asks a follow-up, and then you'll have nothing. Behavioral answers need to come from real memories — AI can help you identify which memories are relevant, not manufacture the memories themselves."
+      }
+    ],
+    "workflow": [
+      "Write your cover letter draft completely before using AI — your first draft is the authentic version",
+      "Use AI to sharpen and find weak spots, not to rewrite",
+      "For behavioral prep, tell AI your real STAR stories and have it help you identify what they demonstrate",
+      "Practice technicals with AI as interviewer — without notes, timed",
+      "After each mock interview, review what you stumbled on and study those areas"
+    ]
+  },
+  {
+    "id": "brainstorming",
+    "title": "Brainstorming & Ideation",
+    "subtitle": "Research directions, project proposals, design exploration",
+    "testing": "Your ability to identify what matters and why. Judgment, not generation.",
+    "helps": [
+      {
+        "use": "Expanding the possibility space",
+        "prompt": "\"I'm working on [problem]. Give me 15 different directions I could take this, ranging from obvious to weird.\""
+      },
+      {
+        "use": "Pressure-testing an idea",
+        "prompt": "\"Here's my idea: [idea]. What are the strongest objections? What would make this fail?\""
+      },
+      {
+        "use": "Finding precedents and related work",
+        "prompt": "\"Has anyone done something like [idea]? What's the closest existing work and how is mine different?\""
+      }
+    ],
+    "hurts": [
+      {
+        "trap": "Accepting AI's first output as your idea",
+        "mechanism": "AI's first suggestions are always the most obvious, most average ideas in its training distribution. They sound reasonable because they are the consensus. If you stop there, you produce consensus work."
+      },
+      {
+        "trap": "Using AI to evaluate which idea is 'best'",
+        "mechanism": "AI doesn't know what you find interesting, what your advisor cares about, or what's feasible given your constraints. It will give you a balanced answer that is useless for making the actual decision."
+      }
+    ],
+    "workflow": [
+      "Generate your own list of ideas first — before asking AI for anything",
+      "Then ask AI for 10+ more, prioritizing quantity over quality",
+      "Combine your list with AI's and identify the 3-5 most interesting intersections",
+      "Use AI to stress-test your favorites with adversarial questions",
+      "Make the final call yourself — you're the one who has to build it"
+    ]
+  }
+]
